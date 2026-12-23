@@ -1,0 +1,8 @@
+node_modules/
+backend/venv/
+__pycache__/
+*.pyc
+backend/uploads/
+backend/chat.db
+frontend/dist/
+.env

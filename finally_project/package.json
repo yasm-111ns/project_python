@@ -1,0 +1,16 @@
+{
+  "name": "finally_project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Чат в реальном времени: FastAPI (backend) + React (frontend)",
+  "scripts": {
+    "postinstall": "npm install --prefix frontend",
+    "backend": "cd backend && python -m uvicorn main:app --reload --port 8000",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently -n backend,frontend \"npm run backend\" \"npm run frontend\"",
+    "build": "npm run build --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
